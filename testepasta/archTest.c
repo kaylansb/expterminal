@@ -8,5 +8,7 @@ int main(){
 
     printf("testando o gitignore (os execs)\n");
 
+    printf("testando o gitignore (os execs) 2\n");
+
     return 0;
 }
